@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <i class="fas"></i> Home
+    </a>
+    <a class="navbar-brand" href="#">
+      <i class="fas fa-coffee"></i> Menu
+    </a>
+    <a class="navbar-brand" href="#">
+      <i class="fas"></i> Contact
+    </a>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <h2 class="mb-4">Food Order Calculator</h2>
+  
+  <form id="orderForm">
+    <div class="mb-3">
+      <label for="burgerQty" class="form-label">Burger ($4.00 each)</label>
+      <input type="number" id="burgerQty" name="burgerQty" class="form-control" min="0" value="0">
+    </div>
+
+    <div class="mb-3">
+      <label for="friesQty" class="form-label">Fries ($2.50 each)</label>
+      <input type="number" id="friesQty" name="friesQty" class="form-control" min="0" value="0">
+    </div>
+
+    <button type="button" class="btn btn-primary" onclick="calculateTotal()">Calculate</button>
+  </form>
+
+  <div id="resultsCard" class="card mt-4" style="display: none;">
+    <div class="card-body">
+      <h5 class="card-title">Order Total</h5>
+      <p id="subtotal" class="card-text"></p>
+      <p id="vat" class="card-text"></p>
+      <p id="total" class="fw-bold card-text"></p>
+    </div>
+  </div>
+</div>
+<footer class="bg-light text-center text-lg-start mt-5 border-top">
+  <div class="container p-4">
+    <p class="mb-0">Des <i class="fas fa-star text-danger"></i> Yan Naing</p>
+  </div>
+</footer>
+
+
+
+
+     <script src="script.js"></script>
+</body>
+</html>
